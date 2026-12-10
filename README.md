@@ -6,8 +6,7 @@ This website showcases my education, technical skills, projects, certifications,
 
 ## 🌐 Live Portfolio
 
-[Visit My Portfolio](https://priyadarshinisiddarth.github.io/priyadarshini-portfolio/)
-
+https://priyadarshinisiddarth.github.io/Portfolio---HTML-CSS/
 ## Technologies Used
 
 - HTML5
